@@ -1,0 +1,7 @@
+.drop-item {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid gray;
+  border-radius: 5px;
+  cursor: pointer;
+}

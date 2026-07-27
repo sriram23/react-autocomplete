@@ -16,7 +16,7 @@ const Search = () => {
       const current = countries.filter((d) =>
         d.name?.toLowerCase().includes(inputValue)
       );
-      setSearchResult(current);
+      setSearchResult(current.slice(0, 10));
     } else {
       setSearchResult([]);
     }
